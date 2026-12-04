@@ -62,3 +62,8 @@ ClientBin/
 *.pfx
 *.publishsettings
 orleans.codegen.cs
+
+# Сгенерированные отчеты
+*.docx
+*.xlsx
+*.pdf

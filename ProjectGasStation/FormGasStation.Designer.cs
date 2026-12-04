@@ -37,6 +37,9 @@ partial class FormGasStation
         salesToolStripMenuItem = new ToolStripMenuItem();
         purchasesToolStripMenuItem = new ToolStripMenuItem();
         reportsToolStripMenuItem = new ToolStripMenuItem();
+        directoryReportToolStripMenuItem = new ToolStripMenuItem();
+        fuelReportToolStripMenuItem = new ToolStripMenuItem();
+        salesDistributionReportToolStripMenuItem = new ToolStripMenuItem();
         menuStrip.SuspendLayout();
         SuspendLayout();
         //
@@ -101,9 +104,34 @@ partial class FormGasStation
         //
         // reportsToolStripMenuItem
         //
+        reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem, fuelReportToolStripMenuItem, salesDistributionReportToolStripMenuItem });
         reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
         reportsToolStripMenuItem.Size = new Size(73, 24);
         reportsToolStripMenuItem.Text = "Отчеты";
+        // 
+        // directoryReportToolStripMenuItem
+        // 
+        directoryReportToolStripMenuItem.Name = "directoryReportToolStripMenuItem";
+        directoryReportToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.W;
+        directoryReportToolStripMenuItem.Size = new Size(380, 26);
+        directoryReportToolStripMenuItem.Text = "Документ со справочниками";
+        directoryReportToolStripMenuItem.Click += DirectoryReportToolStripMenuItem_Click;
+        // 
+        // fuelReportToolStripMenuItem
+        // 
+        fuelReportToolStripMenuItem.Name = "fuelReportToolStripMenuItem";
+        fuelReportToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.E;
+        fuelReportToolStripMenuItem.Size = new Size(380, 26);
+        fuelReportToolStripMenuItem.Text = "Движение топлива";
+        fuelReportToolStripMenuItem.Click += FuelReportToolStripMenuItem_Click;
+        // 
+        // salesDistributionReportToolStripMenuItem
+        // 
+        salesDistributionReportToolStripMenuItem.Name = "salesDistributionReportToolStripMenuItem";
+        salesDistributionReportToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.P;
+        salesDistributionReportToolStripMenuItem.Size = new Size(380, 26);
+        salesDistributionReportToolStripMenuItem.Text = "Распределение продаж топлива";
+        salesDistributionReportToolStripMenuItem.Click += SalesDistributionReportToolStripMenuItem_Click;
         //
         // FormGasStation
         //
@@ -132,4 +160,7 @@ partial class FormGasStation
     private ToolStripMenuItem salesToolStripMenuItem;
     private ToolStripMenuItem purchasesToolStripMenuItem;
     private ToolStripMenuItem reportsToolStripMenuItem;
+    private ToolStripMenuItem directoryReportToolStripMenuItem;
+    private ToolStripMenuItem fuelReportToolStripMenuItem;
+    private ToolStripMenuItem salesDistributionReportToolStripMenuItem;
 }
