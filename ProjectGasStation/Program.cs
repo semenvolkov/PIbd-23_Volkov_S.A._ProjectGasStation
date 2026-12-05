@@ -1,7 +1,7 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
-using ProjectGasStation.Repositories;
 using ProjectGasStation.Repositories.Implementations;
+using ProjectGasStation.Repositories.Interfaces;
 using Serilog;
 using Unity;
 using Unity.Lifetime;
