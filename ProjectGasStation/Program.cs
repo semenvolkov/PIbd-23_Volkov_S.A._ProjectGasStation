@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
+using ProjectGasStation.Data;
 using ProjectGasStation.Repositories.Implementations;
 using ProjectGasStation.Repositories.Interfaces;
 using Serilog;
@@ -31,6 +32,7 @@ internal static class Program
         container.RegisterType<ISupplierRepository, SupplierRepository>(new TransientLifetimeManager());
         container.RegisterType<ISaleRepository, SaleRepository>(new TransientLifetimeManager());
         container.RegisterType<IPurchaseRepository, PurchaseRepository>(new TransientLifetimeManager());
+        container.RegisterType<IFuelPurchaseRepository, FuelPurchaseRepository>(new TransientLifetimeManager());
 
         return container;
     }
