@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using ProjectGasStation.Entities;
 
-namespace ProjectGasStation.Repositories.Implementations;
+namespace ProjectGasStation.Data;
 
 public class DataContext : DbContext
 {
