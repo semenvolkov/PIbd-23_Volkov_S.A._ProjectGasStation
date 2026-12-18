@@ -93,7 +93,7 @@ internal class TableReport
                     .Select(x => new string[] { x.Date.ToString("dd.MM.yyyy HH:mm"), x.Name,
                         x.CountIn?.ToString("0.##") ?? string.Empty, x.CountOut?.ToString("0.##") ?? string.Empty }))
             .Union(
-                [["Всего", "", data.Sum(x => x.CountIn ?? 0).ToString("0.##"), data.Sum(x => x.CountOut ?? 0).ToString("0.##")]])
+                [["Итого", "", data.Sum(x => x.CountIn ?? 0).ToString("0.##"), data.Sum(x => x.CountOut ?? 0).ToString("0.##")]])
             .ToList();
     }
 }
