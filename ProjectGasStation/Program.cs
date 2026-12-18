@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
+using ProjectGasStation.Data;
 using ProjectGasStation.Repositories.Implementations;
 using ProjectGasStation.Repositories.Interfaces;
 using Serilog;

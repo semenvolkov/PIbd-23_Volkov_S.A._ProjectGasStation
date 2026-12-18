@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json;
+using ProjectGasStation.Data;
 using ProjectGasStation.Entities;
 using ProjectGasStation.Repositories.Interfaces;
 
