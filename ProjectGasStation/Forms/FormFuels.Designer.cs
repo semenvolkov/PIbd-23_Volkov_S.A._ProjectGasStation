@@ -2,15 +2,8 @@ namespace ProjectGasStation.Forms;
 
 partial class FormFuels
 {
-    /// <summary>
-    /// Required designer variable.
-    /// </summary>
     private System.ComponentModel.IContainer components = null;
 
-    /// <summary>
-    /// Clean up any resources being used.
-    /// </summary>
-    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
     protected override void Dispose(bool disposing)
     {
         if (disposing && (components != null))
@@ -22,10 +15,6 @@ partial class FormFuels
 
     #region Windows Form Designer generated code
 
-    /// <summary>
-    /// Required method for Designer support - do not modify
-    /// the contents of this method with the code editor.
-    /// </summary>
     private void InitializeComponent()
     {
         panelButtons = new Panel();
@@ -36,9 +25,6 @@ partial class FormFuels
         panelButtons.SuspendLayout();
         ((System.ComponentModel.ISupportInitialize)dataGridViewData).BeginInit();
         SuspendLayout();
-        // 
-        // panelButtons
-        // 
         panelButtons.Controls.Add(buttonDel);
         panelButtons.Controls.Add(buttonUpd);
         panelButtons.Controls.Add(buttonAdd);
@@ -47,9 +33,6 @@ partial class FormFuels
         panelButtons.Name = "panelButtons";
         panelButtons.Size = new Size(148, 450);
         panelButtons.TabIndex = 0;
-        // 
-        // buttonAdd
-        // 
         buttonAdd.Location = new Point(18, 20);
         buttonAdd.Name = "buttonAdd";
         buttonAdd.Size = new Size(112, 40);
@@ -57,9 +40,6 @@ partial class FormFuels
         buttonAdd.Text = "Добавить";
         buttonAdd.UseVisualStyleBackColor = true;
         buttonAdd.Click += ButtonAdd_Click;
-        // 
-        // buttonUpd
-        // 
         buttonUpd.Location = new Point(18, 80);
         buttonUpd.Name = "buttonUpd";
         buttonUpd.Size = new Size(112, 40);
@@ -67,9 +47,6 @@ partial class FormFuels
         buttonUpd.Text = "Изменить";
         buttonUpd.UseVisualStyleBackColor = true;
         buttonUpd.Click += ButtonUpd_Click;
-        // 
-        // buttonDel
-        // 
         buttonDel.Location = new Point(18, 140);
         buttonDel.Name = "buttonDel";
         buttonDel.Size = new Size(112, 40);
@@ -77,9 +54,6 @@ partial class FormFuels
         buttonDel.Text = "Удалить";
         buttonDel.UseVisualStyleBackColor = true;
         buttonDel.Click += ButtonDel_Click;
-        // 
-        // dataGridViewData
-        // 
         dataGridViewData.AllowUserToAddRows = false;
         dataGridViewData.AllowUserToDeleteRows = false;
         dataGridViewData.AllowUserToResizeColumns = false;
@@ -96,9 +70,6 @@ partial class FormFuels
         dataGridViewData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
         dataGridViewData.Size = new Size(652, 450);
         dataGridViewData.TabIndex = 1;
-        // 
-        // FormFuels
-        // 
         AutoScaleDimensions = new SizeF(8F, 20F);
         AutoScaleMode = AutoScaleMode.Font;
         ClientSize = new Size(800, 450);

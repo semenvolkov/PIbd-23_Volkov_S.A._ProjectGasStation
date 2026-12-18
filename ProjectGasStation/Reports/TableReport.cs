@@ -56,7 +56,6 @@ internal class TableReport
 
     private List<string[]> GetData(int fuelId, DateTime startDate, DateTime endDate)
     {
-        // Берем период целыми днями: с 00:00 первого дня до конца последнего дня
         var dateFrom = startDate.Date;
         var dateTo = endDate.Date.AddDays(1).AddMilliseconds(-1);
 

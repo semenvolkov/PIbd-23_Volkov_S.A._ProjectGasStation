@@ -85,14 +85,12 @@ internal class ExcelBuilder
             CustomWidth = true
         }));
 
-        // Шапка таблицы - жирный текст в рамке
         for (var j = 0; j < data.First().Length; ++j)
         {
             CreateCell(j, _rowIndex, data.First()[j], StyleIndex.BoldTextWithBorder);
         }
 
         _rowIndex++;
-        // Строки с данными - обычный текст в рамке
         for (var i = 1; i < data.Count - 1; ++i)
         {
             for (var j = 0; j < data[i].Length; ++j)
@@ -103,7 +101,6 @@ internal class ExcelBuilder
             _rowIndex++;
         }
 
-        // Последняя строка (итоги) - жирный текст в рамке
         for (var j = 0; j < data.Last().Length; ++j)
         {
             CreateCell(j, _rowIndex, data.Last()[j], StyleIndex.BoldTextWithBorder);
@@ -148,7 +145,6 @@ internal class ExcelBuilder
         workbookStylesPart.Stylesheet = new Stylesheet();
 
         var fonts = new Fonts() { Count = 2, KnownFonts = BooleanValue.FromBoolean(true) };
-        // 0 - обычный шрифт
         fonts.Append(new DocumentFormat.OpenXml.Spreadsheet.Font
         {
             FontSize = new FontSize() { Val = 11 },
@@ -156,7 +152,6 @@ internal class ExcelBuilder
             FontFamilyNumbering = new FontFamilyNumbering() { Val = 2 },
             FontScheme = new FontScheme() { Val = new EnumValue<FontSchemeValues>(FontSchemeValues.Minor) }
         });
-        // 1 - жирный шрифт
         fonts.Append(new DocumentFormat.OpenXml.Spreadsheet.Font
         {
             Bold = new Bold(),
@@ -167,7 +162,6 @@ internal class ExcelBuilder
         });
         workbookStylesPart.Stylesheet.Append(fonts);
 
-        // Default Fill (Excel требует две стандартные заливки)
         var fills = new Fills() { Count = 2 };
         fills.Append(new Fill
         {
@@ -179,7 +173,6 @@ internal class ExcelBuilder
         });
         workbookStylesPart.Stylesheet.Append(fills);
 
-        // 0 - без границ, 1 - тонкие границы со всех сторон
         var borders = new Borders() { Count = 2 };
         borders.Append(new Border
         {
@@ -199,7 +192,6 @@ internal class ExcelBuilder
         });
         workbookStylesPart.Stylesheet.Append(borders);
 
-        // Форматы ячеек: порядок совпадает с перечислением StyleIndex
         var cellFormats = new CellFormats() { Count = 4 };
         cellFormats.Append(CreateCellFormat(fontId: 0, borderId: 0));
         cellFormats.Append(CreateCellFormat(fontId: 0, borderId: 1));
