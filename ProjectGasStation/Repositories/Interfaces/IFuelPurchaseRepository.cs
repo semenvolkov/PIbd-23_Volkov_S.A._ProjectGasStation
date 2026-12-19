@@ -1,4 +1,4 @@
-﻿using ProjectGasStation.Entities;
+using ProjectGasStation.Entities;
 
 namespace ProjectGasStation.Repositories.Interfaces;
 
